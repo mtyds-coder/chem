@@ -31,12 +31,22 @@
 <main>
   <header>
     <h1>化学实验室更新日志</h1>
-    <p>记录化学实验室模拟器的版本与主要功能。当前主版本为 v0.3.0。</p>
+    <p>记录化学实验室模拟器的版本与主要功能。当前主版本为 v0.3.1。</p>
   </header>
 
   <section class="timeline" aria-label="版本更新记录">
     <article>
-      <div class="version"><h2>v0.3.0</h2><span class="badge">最新版</span></div>
+      <div class="version"><h2>v0.3.1</h2><span class="badge">最新版</span></div>
+      <ul>
+        <li>左侧素材栏新增「⤢ 展开」按钮：点击后面板从 118px 加宽到 352px，器材与试剂两组素材都从 2 列变成 5 列，再点一次收回 2 列；窄屏（≤680px）下展开为 3 列，避免占满屏幕。</li>
+        <li>修复「试管」在素材栏里的图标：原先管身是一个旋转椭圆、管口椭圆却画在固定坐标，两者对不上，看起来像歪掉的胶囊、管口悬空；改为直管身 + 底部半圆弧 + 与管身对齐的管口椭圆，并补上管内液体与高光。</li>
+        <li>素材栏格子宽度改为 <code>minmax(0,1fr)</code>，长名称（二氧化锰、酚酞、硫酸钠等）不再撑宽列、把相邻格子挤变形。</li>
+      </ul>
+      <a class="file" href="./chem-v0.3.1.html">打开 化学实验室v0.3.1.html</a>
+    </article>
+
+    <article>
+      <div class="version"><h2>v0.3.0</h2><span class="badge">上一版本</span></div>
       <ul>
         <li>新增 8 种试剂：稀硫酸、石灰水、硫酸钠、双氧水、镁条、二氧化锰、酚酞、石蕊（左侧试剂栏现在共 20 种）。</li>
         <li>新增 15 条反应：锌 / 铁 / 镁与稀硫酸或稀盐酸放出氢气；BaCl₂ 与稀硫酸、硫酸钠都生成 BaSO₄ 白色沉淀；石灰水加碳酸钠变浑浊；碳酸钠与稀硫酸放出二氧化碳；氢氧化钠与稀硫酸中和放热。</li>
@@ -52,7 +62,7 @@
     </article>
 
     <article>
-      <div class="version"><h2>v0.2.0</h2><span class="badge">上一版本</span></div>
+      <div class="version"><h2>v0.2.0</h2></div>
       <ul>
         <li>选中台面上的器材后，可打开“器材详情”面板，查看器材类型、标签、温度和容器内物质等信息。</li>
         <li>详情面板会随器材选择、加试剂和温度变化更新，并可随时关闭。</li>
